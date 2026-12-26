@@ -1,0 +1,1567 @@
+{
+  "provenance": {
+    "tsml_eval_source": "https://github.com/time-series-machine-learning/tsml-eval/tree/main/results/classification/Multivariate",
+    "timesnet_source": "arXiv:2210.02186 (Wu et al., ICLR 2023)",
+    "note": "default_split_acc is Fold 0 (exact canonical UEA train/test split); mean_resamples_acc is 30-resample average."
+  },
+  "models": {
+    "DTW_D": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.986667,
+        "mean_resamples_acc": 0.988667,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.2,
+        "mean_resamples_acc": 0.235556,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 0.975,
+        "mean_resamples_acc": 0.9525,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.58,
+        "mean_resamples_acc": 0.492,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.618321,
+        "mean_resamples_acc": 0.645802,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.963768,
+        "mean_resamples_acc": 0.963043,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.323194,
+        "mean_resamples_acc": 0.301521,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.914815,
+        "mean_resamples_acc": 0.929136,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.528661,
+        "mean_resamples_acc": 0.532785,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.53,
+        "mean_resamples_acc": 0.541667,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.189189,
+        "mean_resamples_acc": 0.303153,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.607059,
+        "mean_resamples_acc": 0.612078,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.717073,
+        "mean_resamples_acc": 0.68878,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.872222,
+        "mean_resamples_acc": 0.88037,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.551095,
+        "mean_resamples_acc": 0.547553,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.5,
+        "mean_resamples_acc": 0.521,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.883333,
+        "mean_resamples_acc": 0.82037,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.97713,
+        "mean_resamples_acc": 0.992777,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.710983,
+        "mean_resamples_acc": 0.77052,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.151208,
+        "mean_resamples_acc": 0.153872,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.802632,
+        "mean_resamples_acc": 0.85636,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.774744,
+        "mean_resamples_acc": 0.818089,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.538889,
+        "mean_resamples_acc": 0.536852,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.2,
+        "mean_resamples_acc": 0.22,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.903125,
+        "mean_resamples_acc": 0.922813,
+        "n_resamples": 30
+      }
+    },
+    "DTW_I": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.953333,
+        "mean_resamples_acc": 0.943111,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.266667,
+        "mean_resamples_acc": 0.346667,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 0.725,
+        "mean_resamples_acc": 0.721667,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.958333,
+        "mean_resamples_acc": 0.957407,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.3,
+        "mean_resamples_acc": 0.292667,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.59542,
+        "mean_resamples_acc": 0.441985,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.630435,
+        "mean_resamples_acc": 0.67029,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.304183,
+        "mean_resamples_acc": 0.306844,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.911111,
+        "mean_resamples_acc": 0.914198,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.515891,
+        "mean_resamples_acc": 0.515342,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.51,
+        "mean_resamples_acc": 0.555,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.189189,
+        "mean_resamples_acc": 0.266667,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.376471,
+        "mean_resamples_acc": 0.343333,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.614634,
+        "mean_resamples_acc": 0.638049,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.833333,
+        "mean_resamples_acc": 0.786296,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.489862,
+        "mean_resamples_acc": 0.495742,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.36,
+        "mean_resamples_acc": 0.496333,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.816667,
+        "mean_resamples_acc": 0.760741,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.972556,
+        "mean_resamples_acc": 0.992176,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.739884,
+        "mean_resamples_acc": 0.802312,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.104682,
+        "mean_resamples_acc": 0.10178,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.848684,
+        "mean_resamples_acc": 0.816886,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.774744,
+        "mean_resamples_acc": 0.806257,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.472222,
+        "mean_resamples_acc": 0.484815,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.266667,
+        "mean_resamples_acc": 0.357778,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.865625,
+        "mean_resamples_acc": 0.875833,
+        "n_resamples": 30
+      }
+    },
+    "ROCKET": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.993333,
+        "mean_resamples_acc": 0.995556,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.066667,
+        "mean_resamples_acc": 0.248889,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.99,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.52,
+        "mean_resamples_acc": 0.461333,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.908397,
+        "mean_resamples_acc": 0.86285,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.992754,
+        "mean_resamples_acc": 0.990821,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.444867,
+        "mean_resamples_acc": 0.446768,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.985185,
+        "mean_resamples_acc": 0.980494,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.643871,
+        "mean_resamples_acc": 0.694164,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.54,
+        "mean_resamples_acc": 0.552667,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.513514,
+        "mean_resamples_acc": 0.445946,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.595294,
+        "mean_resamples_acc": 0.566667,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.746341,
+        "mean_resamples_acc": 0.717561,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.9,
+        "mean_resamples_acc": 0.906111,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.636659,
+        "mean_resamples_acc": 0.631536,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.58,
+        "mean_resamples_acc": 0.531333,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.888889,
+        "mean_resamples_acc": 0.88537,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.983133,
+        "mean_resamples_acc": 0.995597,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.83237,
+        "mean_resamples_acc": 0.856262,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.275574,
+        "mean_resamples_acc": 0.283468,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.894737,
+        "mean_resamples_acc": 0.927851,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.843003,
+        "mean_resamples_acc": 0.865529,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.572222,
+        "mean_resamples_acc": 0.513519,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.533333,
+        "mean_resamples_acc": 0.455556,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.940625,
+        "mean_resamples_acc": 0.944271,
+        "n_resamples": 30
+      }
+    },
+    "Arsenal": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.993333,
+        "mean_resamples_acc": 0.996444,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.133333,
+        "mean_resamples_acc": 0.26,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.989167,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.46,
+        "mean_resamples_acc": 0.466667,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.900763,
+        "mean_resamples_acc": 0.848092,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.985507,
+        "mean_resamples_acc": 0.99058,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.460076,
+        "mean_resamples_acc": 0.476933,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.981481,
+        "mean_resamples_acc": 0.980247,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.653235,
+        "mean_resamples_acc": 0.707662,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.53,
+        "mean_resamples_acc": 0.559,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.472973,
+        "mean_resamples_acc": 0.446396,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.541176,
+        "mean_resamples_acc": 0.551059,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.741463,
+        "mean_resamples_acc": 0.724878,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.905556,
+        "mean_resamples_acc": 0.89463,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.642336,
+        "mean_resamples_acc": 0.63336,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.53,
+        "mean_resamples_acc": 0.533667,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.883333,
+        "mean_resamples_acc": 0.888519,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.982561,
+        "mean_resamples_acc": 0.995521,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.82659,
+        "mean_resamples_acc": 0.854143,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.276767,
+        "mean_resamples_acc": 0.283289,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.901316,
+        "mean_resamples_acc": 0.928289,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.846416,
+        "mean_resamples_acc": 0.86678,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.494444,
+        "mean_resamples_acc": 0.487778,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.533333,
+        "mean_resamples_acc": 0.464444,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.928125,
+        "mean_resamples_acc": 0.946354,
+        "n_resamples": 30
+      }
+    },
+    "HIVE-COTE_2.0": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.993333,
+        "mean_resamples_acc": 0.995778,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.266667,
+        "mean_resamples_acc": 0.282222,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.989167,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.999537,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.56,
+        "mean_resamples_acc": 0.498667,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.946565,
+        "mean_resamples_acc": 0.894402,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.998309,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.771863,
+        "mean_resamples_acc": 0.790875,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.988889,
+        "mean_resamples_acc": 0.985062,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.660329,
+        "mean_resamples_acc": 0.71347,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.53,
+        "mean_resamples_acc": 0.552333,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.472973,
+        "mean_resamples_acc": 0.397748,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.548235,
+        "mean_resamples_acc": 0.563412,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.731707,
+        "mean_resamples_acc": 0.728618,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.933333,
+        "mean_resamples_acc": 0.926852,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.642741,
+        "mean_resamples_acc": 0.636956,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.54,
+        "mean_resamples_acc": 0.531667,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.894444,
+        "mean_resamples_acc": 0.892037,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.979131,
+        "mean_resamples_acc": 0.995569,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.998073,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.290486,
+        "mean_resamples_acc": 0.294274,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.907895,
+        "mean_resamples_acc": 0.930482,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.890785,
+        "mean_resamples_acc": 0.878726,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.5,
+        "mean_resamples_acc": 0.50463,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.466667,
+        "mean_resamples_acc": 0.437778,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.928125,
+        "mean_resamples_acc": 0.948854,
+        "n_resamples": 30
+      }
+    },
+    "HIVE-COTE_1.0": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.99,
+        "mean_resamples_acc": 0.979889,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.133333,
+        "mean_resamples_acc": 0.293333,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.986111,
+        "mean_resamples_acc": 0.992593,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.48,
+        "mean_resamples_acc": 0.476,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.633588,
+        "mean_resamples_acc": 0.781679,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.790875,
+        "mean_resamples_acc": 0.806844,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.97037,
+        "mean_resamples_acc": 0.942593,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.656356,
+        "mean_resamples_acc": 0.691657,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.55,
+        "mean_resamples_acc": 0.537667,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.445946,
+        "mean_resamples_acc": 0.377928,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.482353,
+        "mean_resamples_acc": 0.504118,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.721951,
+        "mean_resamples_acc": 0.721789,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.9,
+        "mean_resamples_acc": 0.902778,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.575426,
+        "mean_resamples_acc": 0.538362,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.61,
+        "mean_resamples_acc": 0.521667,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.888889,
+        "mean_resamples_acc": 0.828519,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.933962,
+        "mean_resamples_acc": 0.971936,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.982659,
+        "mean_resamples_acc": 0.979769,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.320608,
+        "mean_resamples_acc": 0.328681,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.888158,
+        "mean_resamples_acc": 0.90636,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.853242,
+        "mean_resamples_acc": 0.860182,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.461111,
+        "mean_resamples_acc": 0.516667,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.333333,
+        "mean_resamples_acc": 0.406667,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.890625,
+        "mean_resamples_acc": 0.913125,
+        "n_resamples": 30
+      }
+    },
+    "InceptionTime": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.983333,
+        "mean_resamples_acc": 0.991,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.2,
+        "mean_resamples_acc": 0.22,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.986111,
+        "mean_resamples_acc": 0.994444,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.985507,
+        "mean_resamples_acc": 0.986473,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.231939,
+        "mean_resamples_acc": 0.279214,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.877778,
+        "mean_resamples_acc": 0.920988,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.56,
+        "mean_resamples_acc": 0.561333,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.364865,
+        "mean_resamples_acc": 0.423874,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.642353,
+        "mean_resamples_acc": 0.657373,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.580488,
+        "mean_resamples_acc": 0.732033,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.888889,
+        "mean_resamples_acc": 0.887222,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.612328,
+        "mean_resamples_acc": 0.339686,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.961111,
+        "mean_resamples_acc": 0.966296,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.987707,
+        "mean_resamples_acc": 0.996827,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.881579,
+        "mean_resamples_acc": 0.916886,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.83959,
+        "mean_resamples_acc": 0.846871,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.472222,
+        "mean_resamples_acc": 0.52037,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.4,
+        "mean_resamples_acc": 0.42,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.878125,
+        "mean_resamples_acc": 0.912292,
+        "n_resamples": 30
+      }
+    },
+    "ResNet": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.98,
+        "mean_resamples_acc": 0.982556,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.333333,
+        "mean_resamples_acc": 0.362222,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.986111,
+        "mean_resamples_acc": 0.993981,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.62,
+        "mean_resamples_acc": 0.632,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.175573,
+        "mean_resamples_acc": 0.454453,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.992754,
+        "mean_resamples_acc": 0.991787,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.258555,
+        "mean_resamples_acc": 0.286185,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.855556,
+        "mean_resamples_acc": 0.871852,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.587684,
+        "mean_resamples_acc": 0.629711,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.57,
+        "mean_resamples_acc": 0.547,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.243243,
+        "mean_resamples_acc": 0.353153,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.590588,
+        "mean_resamples_acc": 0.597843,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.687805,
+        "mean_resamples_acc": 0.638862,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.944444,
+        "mean_resamples_acc": 0.941111,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.619627,
+        "mean_resamples_acc": 0.429359,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.53,
+        "mean_resamples_acc": 0.497667,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.977778,
+        "mean_resamples_acc": 0.971111,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.98542,
+        "mean_resamples_acc": 0.996446,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.797688,
+        "mean_resamples_acc": 0.819461,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.30003,
+        "mean_resamples_acc": 0.308599,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.907895,
+        "mean_resamples_acc": 0.912281,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.767918,
+        "mean_resamples_acc": 0.761092,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.466667,
+        "mean_resamples_acc": 0.502407,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.333333,
+        "mean_resamples_acc": 0.308889,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.865625,
+        "mean_resamples_acc": 0.883542,
+        "n_resamples": 30
+      }
+    },
+    "DrCIF": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.98,
+        "mean_resamples_acc": 0.978778,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.333333,
+        "mean_resamples_acc": 0.233333,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 1.0,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.986111,
+        "mean_resamples_acc": 0.992593,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.54,
+        "mean_resamples_acc": 0.576,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.923664,
+        "mean_resamples_acc": 0.905598,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.978261,
+        "mean_resamples_acc": 0.98744,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.692015,
+        "mean_resamples_acc": 0.671483,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.992593,
+        "mean_resamples_acc": 0.978148,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.620034,
+        "mean_resamples_acc": 0.668757,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.6,
+        "mean_resamples_acc": 0.556667,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.527027,
+        "mean_resamples_acc": 0.463063,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.345882,
+        "mean_resamples_acc": 0.344431,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.790244,
+        "mean_resamples_acc": 0.76439,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.894444,
+        "mean_resamples_acc": 0.911111,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.555961,
+        "mean_resamples_acc": 0.553474,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.44,
+        "mean_resamples_acc": 0.495667,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.844444,
+        "mean_resamples_acc": 0.844815,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.976558,
+        "mean_resamples_acc": 0.994216,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.997495,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.307784,
+        "mean_resamples_acc": 0.306482,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.901316,
+        "mean_resamples_acc": 0.898026,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.877133,
+        "mean_resamples_acc": 0.869625,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.494444,
+        "mean_resamples_acc": 0.507778,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.533333,
+        "mean_resamples_acc": 0.408889,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.909375,
+        "mean_resamples_acc": 0.922604,
+        "n_resamples": 30
+      }
+    },
+    "STC": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.99,
+        "mean_resamples_acc": 0.975111,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.266667,
+        "mean_resamples_acc": 0.317778,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 0.975,
+        "mean_resamples_acc": 0.979167,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.986111,
+        "mean_resamples_acc": 0.989352,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.36,
+        "mean_resamples_acc": 0.434667,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.778626,
+        "mean_resamples_acc": 0.746819,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.992754,
+        "mean_resamples_acc": 0.98744,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.821293,
+        "mean_resamples_acc": 0.823574,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.888889,
+        "mean_resamples_acc": 0.84284,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.646141,
+        "mean_resamples_acc": 0.697645,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.51,
+        "mean_resamples_acc": 0.534,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.391892,
+        "mean_resamples_acc": 0.34955,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.288235,
+        "mean_resamples_acc": 0.287686,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.721951,
+        "mean_resamples_acc": 0.721463,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.861111,
+        "mean_resamples_acc": 0.84463,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.58678,
+        "mean_resamples_acc": 0.57817,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.5,
+        "mean_resamples_acc": 0.508333,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.872222,
+        "mean_resamples_acc": 0.843519,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.940537,
+        "mean_resamples_acc": 0.976977,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.971098,
+        "mean_resamples_acc": 0.984008,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.29496,
+        "mean_resamples_acc": 0.306243,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.888158,
+        "mean_resamples_acc": 0.880921,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.83959,
+        "mean_resamples_acc": 0.847327,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.533333,
+        "mean_resamples_acc": 0.516296,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.466667,
+        "mean_resamples_acc": 0.44,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.85,
+        "mean_resamples_acc": 0.870313,
+        "n_resamples": 30
+      }
+    },
+    "TapNet": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.956667,
+        "mean_resamples_acc": 0.971333,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.2,
+        "mean_resamples_acc": 0.302222,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.991667,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.975,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.956522,
+        "mean_resamples_acc": 0.96087,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.307985,
+        "mean_resamples_acc": 0.289861,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.903704,
+        "mean_resamples_acc": 0.894568,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.47,
+        "mean_resamples_acc": 0.513333,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.337838,
+        "mean_resamples_acc": 0.323423,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.281176,
+        "mean_resamples_acc": 0.329529,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.790244,
+        "mean_resamples_acc": 0.739675,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.877778,
+        "mean_resamples_acc": 0.836296,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.512571,
+        "mean_resamples_acc": 0.463314,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.811111,
+        "mean_resamples_acc": 0.902963,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.855632,
+        "mean_resamples_acc": 0.936507,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.875,
+        "mean_resamples_acc": 0.858114,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.935154,
+        "mean_resamples_acc": 0.956769,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.483333,
+        "mean_resamples_acc": 0.53463,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.133333,
+        "mean_resamples_acc": 0.351111,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.9,
+        "mean_resamples_acc": 0.883854,
+        "n_resamples": 30
+      }
+    },
+    "TDE": {
+      "ArticularyWordRecognition": {
+        "default_split_acc": 0.993333,
+        "mean_resamples_acc": 0.977333,
+        "n_resamples": 30
+      },
+      "AtrialFibrillation": {
+        "default_split_acc": 0.266667,
+        "mean_resamples_acc": 0.302222,
+        "n_resamples": 30
+      },
+      "BasicMotions": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.991667,
+        "n_resamples": 30
+      },
+      "Cricket": {
+        "default_split_acc": 0.986111,
+        "mean_resamples_acc": 0.993056,
+        "n_resamples": 30
+      },
+      "DuckDuckGeese": {
+        "default_split_acc": 0.34,
+        "mean_resamples_acc": 0.322,
+        "n_resamples": 30
+      },
+      "EigenWorms": {
+        "default_split_acc": 0.938931,
+        "mean_resamples_acc": 0.863359,
+        "n_resamples": 30
+      },
+      "Epilepsy": {
+        "default_split_acc": 0.992754,
+        "mean_resamples_acc": 0.99686,
+        "n_resamples": 30
+      },
+      "EthanolConcentration": {
+        "default_split_acc": 0.555133,
+        "mean_resamples_acc": 0.526109,
+        "n_resamples": 30
+      },
+      "ERing": {
+        "default_split_acc": 0.962963,
+        "mean_resamples_acc": 0.938889,
+        "n_resamples": 30
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.564415,
+        "mean_resamples_acc": 0.606375,
+        "n_resamples": 30
+      },
+      "FingerMovements": {
+        "default_split_acc": 0.56,
+        "mean_resamples_acc": 0.538333,
+        "n_resamples": 30
+      },
+      "HandMovementDirection": {
+        "default_split_acc": 0.378378,
+        "mean_resamples_acc": 0.376577,
+        "n_resamples": 30
+      },
+      "Handwriting": {
+        "default_split_acc": 0.561176,
+        "mean_resamples_acc": 0.55851,
+        "n_resamples": 30
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.746341,
+        "mean_resamples_acc": 0.722276,
+        "n_resamples": 30
+      },
+      "Libras": {
+        "default_split_acc": 0.85,
+        "mean_resamples_acc": 0.876481,
+        "n_resamples": 30
+      },
+      "LSST": {
+        "default_split_acc": 0.570154,
+        "mean_resamples_acc": 0.562625,
+        "n_resamples": 30
+      },
+      "MotorImagery": {
+        "default_split_acc": 0.59,
+        "mean_resamples_acc": 0.54,
+        "n_resamples": 30
+      },
+      "NATOPS": {
+        "default_split_acc": 0.838889,
+        "mean_resamples_acc": 0.816111,
+        "n_resamples": 30
+      },
+      "PenDigits": {
+        "default_split_acc": 0.935392,
+        "mean_resamples_acc": 0.971603,
+        "n_resamples": 30
+      },
+      "PEMS-SF": {
+        "default_split_acc": 1.0,
+        "mean_resamples_acc": 0.998459,
+        "n_resamples": 30
+      },
+      "PhonemeSpectra": {
+        "default_split_acc": 0.246048,
+        "mean_resamples_acc": 0.232558,
+        "n_resamples": 30
+      },
+      "RacketSports": {
+        "default_split_acc": 0.835526,
+        "mean_resamples_acc": 0.89057,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.812287,
+        "mean_resamples_acc": 0.834812,
+        "n_resamples": 30
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.5,
+        "mean_resamples_acc": 0.527222,
+        "n_resamples": 30
+      },
+      "StandWalkJump": {
+        "default_split_acc": 0.333333,
+        "mean_resamples_acc": 0.362222,
+        "n_resamples": 30
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.925,
+        "mean_resamples_acc": 0.927188,
+        "n_resamples": 30
+      }
+    },
+    "TimesNet": {
+      "EthanolConcentration": {
+        "default_split_acc": 0.297,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "FaceDetection": {
+        "default_split_acc": 0.675,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "Handwriting": {
+        "default_split_acc": 0.261,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "Heartbeat": {
+        "default_split_acc": 0.751,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "PEMS-SF": {
+        "default_split_acc": 0.884,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "SelfRegulationSCP1": {
+        "default_split_acc": 0.898,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "SelfRegulationSCP2": {
+        "default_split_acc": 0.511,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      },
+      "UWaveGestureLibrary": {
+        "default_split_acc": 0.803,
+        "source": "https://arxiv.org/html/2210.02186v3"
+      }
+    }
+  }
+}
